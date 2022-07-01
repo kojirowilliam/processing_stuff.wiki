@@ -1,1 +1,1 @@
-If you're looking at this page, you're probably at the wrong place! I'm just a dude trying to create cool shit out of Processing.
+If you're looking at this page, you're probably at the wrong place! I'm just a dude trying to create cool shit in Processing.
