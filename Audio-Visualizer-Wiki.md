@@ -27,12 +27,15 @@
 * int surrCount = 1 ?
 * boolean direction = false ?
 * A while loop when -width/2 < x < width * 1.5 = -canvasWidth/2 < x < 1.5 * canvasWidth
+> * Why is there a total of width*2 iterations in the while loop
 > * constants within this:
 > > * float surroundingRadius
 > > * float surrRadMin = sphereRadius + 0.5 sphereRadius * surrCount ~ 150 + 75 * surrCount
 > > * float surrRadMax = surrRadMin + surrRadMin * 1/8
-> > * float surrYOffset 
-> > * float addon = frameCount
+> > * float surrYOffset ?
+> > * float addon = frameCount * 1.5
+> > > * This is influenced by direction
+
 
 <strong>Things to keep in mind</strong>
 * Should use dataPath(audioFileName+".txt")); since it gets the dataPath of any given folder the file is running in.
